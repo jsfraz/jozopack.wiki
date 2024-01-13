@@ -1,1 +1,1 @@
-Nezapomeňte mít ve svém životě swag.
+Hranatý bloky jsou prostě nej!
