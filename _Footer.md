@@ -1,0 +1,1 @@
+Nezapomeňte mít ve svém životě swag.
